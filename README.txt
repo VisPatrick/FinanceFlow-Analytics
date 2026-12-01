@@ -132,7 +132,7 @@ Principais tabelas:
 - Os geradores CSV atuais não precisam de conexão MySQL. A geração pode sobrescrever arquivos em `data/raw/`; faça uma cópia antes de executar os scripts.
 - Nunca inclua credenciais, extratos bancários, notas fiscais ou cadastros operacionais reais no portfólio.
 
-O projeto foi concebido para simulação financeira e utiliza geradores com Faker. A origem dos arquivos CSV já publicados deve ser confirmada pelo autor. Dados gerados podem coincidir com identificadores ou contatos reais; não utilize esses registros para contato, pagamento ou validação cadastral.
+O FinanceFlow Analytics é um projeto de portfólio com dados integralmente sintéticos, gerados exclusivamente para fins de estudo, sem utilização de dados empresariais reais, conforme confirmação do autor. Os geradores utilizam Faker e regras de simulação financeira. Eventuais nomes comerciais são referências de simulação, não evidências de relações comerciais reais. Dados gerados podem coincidir com identificadores ou contatos reais; não utilize esses registros para contato, pagamento ou validação cadastral.
 
 Novas bases e exportações são ignoradas pelo Git por padrão. Arquivos previamente rastreados continuam versionados e suas alterações devem ser revisadas antes de publicar. A proteção não elimina versões anteriores do histórico.
 
