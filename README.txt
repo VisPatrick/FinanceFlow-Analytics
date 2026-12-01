@@ -88,7 +88,8 @@ data/
 powerbi/
 dashboard/
 
-README.md
+README.txt
+```
 
 ---
 
@@ -120,6 +121,20 @@ Principais tabelas:
 - Pagamentos
 - Contas a Receber
 - Recebimentos
+
+---
+
+## Segurança e configuração local
+
+- Instale as dependências com `python -m pip install -r requirements.txt`.
+- Para conexões MySQL, copie `.env.example` para `.env` na raiz do projeto e preencha as credenciais localmente. O arquivo é carregado sem interpolação; variáveis já definidas no ambiente têm prioridade.
+- Utilize apenas bancos de testes. O usuário de exemplo é destinado à leitura; permissões adicionais deverão ser definidas conforme as necessidades de um futuro ETL, sem utilizar root na aplicação.
+- Os geradores CSV atuais não precisam de conexão MySQL. A geração pode sobrescrever arquivos em `data/raw/`; faça uma cópia antes de executar os scripts.
+- Nunca inclua credenciais, extratos bancários, notas fiscais ou cadastros operacionais reais no portfólio.
+
+O FinanceFlow Analytics é um projeto de portfólio com dados integralmente sintéticos, gerados exclusivamente para fins de estudo, sem utilização de dados empresariais reais, conforme confirmação do autor. Os geradores utilizam Faker e regras de simulação financeira. Eventuais nomes comerciais são referências de simulação, não evidências de relações comerciais reais. Dados gerados podem coincidir com identificadores ou contatos reais; não utilize esses registros para contato, pagamento ou validação cadastral.
+
+Novas bases e exportações são ignoradas pelo Git por padrão. Arquivos previamente rastreados continuam versionados e suas alterações devem ser revisadas antes de publicar. A proteção não elimina versões anteriores do histórico.
 
 ---
 

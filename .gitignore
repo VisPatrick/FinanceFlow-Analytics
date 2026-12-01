@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FinanceFlow: credentials, database backups and private datasets
+.env.*
+!.env.example
+*.pem
+*.key
+*.bak
+*.bkp
+*.sql.gz
+*.sql.zip
+/data/private/
+/data/raw/*
+/data/processed/*
+/data/export/*
+# Existing tracked datasets remain tracked; review changes before publishing.
